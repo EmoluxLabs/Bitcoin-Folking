@@ -179,7 +179,7 @@ class ImportDescriptorsTest(ObscoinTestFramework):
         node = self.nodes[1]
         node.createwallet(wallet_name="keypool_bound", blank=True)
         wrpc = node.get_wallet_rpc("keypool_bound")
-        desc = descsum_create("wpkh(tprv8ZgxMBicQKsPd7Uf69XL1XwhmjHopUGep8GuEiJDZmbQz6o58LninorQAfcKZWARbtRtfnLcJ5MQ2AtHcQJCCRUcMRvmDUjyEmNUWwx8UbK/0h/0h/*)")
+        desc = descsum_create("wpkh(eXBVHVRhPYXameQYBiksoH5LNpM1EEHik3AUzDyaguYQHdUF6BVpS2y5redQYY8iS7hyRLYxaP36EdqMQNnQzn3X5XQcBE6gmL8X32CoiyFet4Qs/0h/0h/*)")
         self.test_importdesc({"desc": desc, "timestamp": "now"},
                              success=False, error_code=-8, error_message='End of range is too high',
                              warnings=['Range not given, using default keypool range'], wallet=wrpc)
@@ -724,8 +724,8 @@ class ImportDescriptorsTest(ObscoinTestFramework):
         assert_raises_rpc_error(-4, 'This wallet has no available keys', w1.getrawchangeaddress, 'legacy')
 
         # # Test importing a descriptor containing a WIF private key
-        wif_priv = "cTe1f5rdT8A8DFgVWTjyPwACsDPJM9ff4QngFxUixCSvvbg1x6sh"
-        address = "2MuhcG52uHPknxDgmGPsV18jSHFBnnRgjPg"
+        wif_priv = "Hfzw3b6PDbofTXzwGqcZHq9MG2sTL1ELPJg8CGUhbRjYAZTFbn63"
+        address = "2CFb8dTszF4dmKpLggKsqN8CZB919hicqVX"
         desc = "sh(wpkh(" + wif_priv + "))"
         self.log.info("Should import a descriptor with a WIF private key as spendable")
         self.test_importdesc({"desc": descsum_create(desc),

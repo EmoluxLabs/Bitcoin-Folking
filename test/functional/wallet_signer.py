@@ -96,14 +96,14 @@ class WalletSignerTest(ObscoinTestFramework):
         assert_equal(address_info['hdkeypath'], "m/84h/1h/0h/0/0")
 
         address2 = hww.getnewaddress(address_type="p2sh-segwit")
-        assert_equal(address2, "2N2gQKzjUe47gM8p1JZxaAkTcoHPXV6YyVp")
+        assert_equal(address2, "2CNZvhPaZbizeijTviVxvXjvjhBCtQ4ZHX6")
         address_info = hww.getaddressinfo(address2)
         assert_equal(address_info['solvable'], True)
         assert_equal(address_info['ismine'], True)
         assert_equal(address_info['hdkeypath'], "m/49h/1h/0h/0/0")
 
         address3 = hww.getnewaddress(address_type="legacy")
-        assert_equal(address3, "n1LKejAadN6hg2FrBXoU1KrwX4uK16mco9")
+        assert_equal(address3, "2EAJXenYJn6DeqCKUmoTBXUZ5RredBTfnY6")
         address_info = hww.getaddressinfo(address3)
         assert_equal(address_info['solvable'], True)
         assert_equal(address_info['ismine'], True)
@@ -160,14 +160,14 @@ class WalletSignerTest(ObscoinTestFramework):
         assert mock_wallet.getwalletinfo()['private_keys_enabled']
 
         result = mock_wallet.importdescriptors([{
-            "desc": "tr([00000001/86h/1h/0']tprv8ZgxMBicQKsPd7Uf69XL1XwhmjHopUGep8GuEiJDZmbQz6o58LninorQAfcKZWARbtRtfnLcJ5MQ2AtHcQJCCRUcMRvmDUjyEmNUWwx8UbK/0/*)#7ew68cn8",
+            "desc": "tr([00000001/86h/1h/0']eXBVHVRhPYXameQYBiksoH5LNpM1EEHik3AUzDyaguYQHdUF6BVpS2y5redQYY8iS7hyRLYxaP36EdqMQNnQzn3X5XQcBE6gmL8X32CoiyFet4Qs/0/*)#hsdz5hvk",
             "timestamp": 0,
             "range": [0,1],
             "internal": False,
             "active": True
         },
         {
-            "desc": "tr([00000001/86h/1h/0']tprv8ZgxMBicQKsPd7Uf69XL1XwhmjHopUGep8GuEiJDZmbQz6o58LninorQAfcKZWARbtRtfnLcJ5MQ2AtHcQJCCRUcMRvmDUjyEmNUWwx8UbK/1/*)#0dtm6drl",
+            "desc": "tr([00000001/86h/1h/0']eXBVHVRhPYXameQYBiksoH5LNpM1EEHik3AUzDyaguYQHdUF6BVpS2y5redQYY8iS7hyRLYxaP36EdqMQNnQzn3X5XQcBE6gmL8X32CoiyFet4Qs/1/*)#xygrfzuw",
             "timestamp": 0,
             "range": [0, 0],
             "internal": True,

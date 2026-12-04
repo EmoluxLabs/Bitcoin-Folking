@@ -33,7 +33,7 @@ inline constexpr DatabaseFormat DATABASE_FORMATS[] = {
        DatabaseFormat::SQLITE,
 };
 
-inline const std::string ADDRESS_OBSRT1_UNSPENDABLE = "1111111111111111111111111111111112m1s9K";
+inline const std::string ADDRESS_OBSRT1_UNSPENDABLE = "obsrt1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqxkgsln";
 
 std::unique_ptr<CWallet> CreateSyncedWallet(interfaces::Chain& chain, CChain& cchain, const CKey& key);
 

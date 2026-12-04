@@ -59,7 +59,7 @@ class RPCGenerateTest(ObscoinTestFramework):
 
         self.log.info('Generate an empty block to a combo descriptor with uncompressed pubkey')
         combo_key = '0408ef68c46d20596cc3f6ddf7c8794f71913add807f1dc55949fa805d764d191c0b7ce6894c126fce0babc6663042f3dde9b0cf76467ea315514e5a6731149c67'
-        combo_address = 'mkc9STceoCcjoXEXe6cm66iJbmjM6zR9B2'
+        combo_address = '2DuaMSWzNwvjgxhJAENGUcFQSWZUfJNi3RK'
         hash = self.generateblock(node, 'combo(' + combo_key + ')', [])['hash']
         block = node.getblock(hash, 2)
         assert_equal(len(block['tx']), 1)
@@ -112,11 +112,11 @@ class RPCGenerateTest(ObscoinTestFramework):
         assert_raises_rpc_error(-5, 'Invalid address or descriptor', self.generateblock, node, '1234', [])
 
         self.log.info('Fail to generate block with a ranged descriptor')
-        ranged_descriptor = 'pkh(tpubD6NzVbkrYhZ4XgiXtGrdW5XDAPFCL9h7we1vwNCpn8tGbBcgfVYjXyhWo4E1xkh56hjod1RhGjxbaTLV3X4FyWuejifB9jusQ46QzG87VKp/0/*)'
+        ranged_descriptor = 'pkh(eXBVmqrb41mn76qiApHx1vtuHf8BnSpp89o5W29UjMjWftpMM4PSTWjBJUsz1NsePmVAvXMGLwa43odbUayg9TtHbRznjF1PsPov8Ew36uVPSvwT/0/*)'
         assert_raises_rpc_error(-8, 'Ranged descriptor not accepted. Maybe pass through deriveaddresses first?', self.generateblock, node, ranged_descriptor, [])
 
         self.log.info('Fail to generate block with a descriptor missing a private key')
-        child_descriptor = 'pkh(tpubD6NzVbkrYhZ4XgiXtGrdW5XDAPFCL9h7we1vwNCpn8tGbBcgfVYjXyhWo4E1xkh56hjod1RhGjxbaTLV3X4FyWuejifB9jusQ46QzG87VKp/0\'/0)'
+        child_descriptor = 'pkh(eXBVmqrb41mn76qiApHx1vtuHf8BnSpp89o5W29UjMjWftpMM4PSTWjBJUsz1NsePmVAvXMGLwa43odbUayg9TtHbRznjF1PsPov8Ew36uVPSvwT/0\'/0)'
         assert_raises_rpc_error(-5, 'Cannot derive script without private keys', self.generateblock, node, child_descriptor, [])
 
     def test_generate(self):

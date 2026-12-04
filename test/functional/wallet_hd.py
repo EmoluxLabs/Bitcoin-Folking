@@ -99,7 +99,7 @@ class WalletHDTest(ObscoinTestFramework):
 
         # Import a non-HD private key in the HD wallet
         non_hd_add = 'obsrt1qmevj8zfx0wdvp05cqwkmr6mxkfx60yez354c3s'
-        non_hd_key = 'cS9umN9w6cDMuRVYdbkfE4c7YUFLJRoXMfhQ569uY4odiQbVN8Rt'
+        non_hd_key = 'HeWq9sPgs5ru9hozPydF7xbFwHjVHHNCgZar1Q9tBJ6ExNKmupM9'
         wallet_importprivkey(self.nodes[1], non_hd_key, "now")
 
         # This should be enough to keep the master key and the non-HD key

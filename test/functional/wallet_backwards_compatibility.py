@@ -332,7 +332,7 @@ class BackwardsCompatibilityTest(ObscoinTestFramework):
 
         node_master.createwallet(wallet_name="miniscript")
         wallet = node_master.get_wallet_rpc("miniscript")
-        miniscript_desc = "wsh(or_b(pk([deadbeef/0h/1h/2h]tprv8ZgxMBicQKsPerQj6m35no46amfKQdjY7AhLnmatHYXs8S4MTgeZYkWAn4edSGwwL3vkSiiGqSZQrmy5D3P5gBoqgvYP2fCUpBwbKTMTAkL/3h/*),s:pk([beefdead/4h/5h]tpubD6NzVbkrYhZ4YU9vM1s53UhD75UyJatx8EMzMZ3VUjR2FciNfLLkAw6a4pWACChzobTseNqdWk4G7ZdBqRDLtLSACKykTScmqibb1ZrCvJu/6/7/*)))"
+        miniscript_desc = "wsh(or_b(pk([deadbeef/0h/1h/2h]eXBVHVRhPYXameQYBkVosHgr8bc7d3L6FdKwsX218TbgxMFBYKq5iNJwhQa4K9XkjzUkw4iTS9yTuBCZRDPVnNgby1AwQZbJP9JyYbdNqmfcrYvd/3h/*),s:pk([beefdead/4h/5h]eXBVmqrb41mn76qiAq5PQPdujCXMnPX3u8EHLCjpnmvMLbQt6ipY9WZyK7qP4edvXzwBrEEzQxwTz3dh985xrFnSgLpKEhciShWd2gbYGvkpfd5i/6/7/*)))"
         miniscript_apos = miniscript_desc.replace("[beefdead/4h/5h]", "[beefdead/4'/5']")
         assert miniscript_apos != miniscript_desc
         for desc in [miniscript_desc, miniscript_apos]:

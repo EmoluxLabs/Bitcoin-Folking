@@ -23,14 +23,15 @@ The CPU miner is kept running as follows:
 
 ```sh
 ./minerd -u ... -p ... -o http://127.0.0.1:8332 --no-stratum \
-        --coinbase-addr 1NQpH6Nf8QtR2HphLRcvuVqfhXBXsiWn8r \
+        --coinbase-addr 3RK5qbTAZGJtL4a9YgK7rRwEWARMkfqZ8NZD \
         --algo sha256d --no-longpoll --scantime 3 --retry-pause 1
 ```
 
-The payout address is derived from first BIP32 test vector master key:
+The payout address is derived from the first BIP32 test vector master
+key, re-encoded with this chain's BIP32 prefixes:
 
 ```
-pkh(xprv9s21ZrQH143K3QTDL4LXw2F7HEK3wJUD2nW2nRk4stbPy6cq3jPPqjiChkVvvNKmPGJxWUtg6LnF5kejMRNNU3TGtRBeJgk33yuGBxrMPHi/44h/0h/0h/<0;1>/*)#fkjtr0yn
+pkh(HpuRGgwmAE3xW4ubJsS2cKokihGJrjP2PNwZpUzf6BZj8zEp4xiL6rymGocpwSKtZmiDoyAU6wGpauEmHAQFStjcFptY5xi4spFS8AJHjrNjBusY/44h/0h/0h/<0;1>/*)#05hd90ge
 ```
 
 It uses `pkh()` because `tr()` outputs at low heights are not spendable (`unexpected-witness`).

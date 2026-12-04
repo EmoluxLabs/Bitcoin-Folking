@@ -33,11 +33,11 @@ class ScanblocksTest(ObscoinTestFramework):
         _, spk_1, addr_1 = getnewdestination()
         wallet.send_to(from_node=node, scriptPubKey=spk_1, amount=1 * COIN)
 
-        parent_key = "tpubD6NzVbkrYhZ4WaWSyoBvQwbpLkojyoTZPRsgXELWz3Popb3qkjcJyJUGLnL4qHHoQvao8ESaAstxYSnhyswJ76uZPStJRJCTKvosUCJZL5B"
+        parent_key = "eXBVmqrb41mn76qiAoBjw2REaZzGPdCNfoSqwTwLUwbeN6irtHnscbyEsvCkkvbkSe1meqa7LSo4vhmXqYy8NQFAdZandtjczfNCiAokZPMRBcgv"
         # send 1.0, mempool only
         # childkey 5 of `parent_key`
         wallet.send_to(from_node=node,
-                       scriptPubKey=address_to_scriptpubkey("mkS4HXoTYWRTescLGaUTGbtTTYX5EjJyEE"),
+                       scriptPubKey=address_to_scriptpubkey("2DuQGHbBBhEYQp3fxrr8AnkabNLGPUFPofy"),
                        amount=1 * COIN)
 
         # mine a block and assure that the mined blockhash is in the filterresult

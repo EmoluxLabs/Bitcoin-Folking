@@ -34,7 +34,7 @@ void initialize_setup()
     static FuzzedWallet fuzzed_wallet{
         *g_setup->m_node.chain,
         "fuzzed_wallet_a",
-        "tprv8ZgxMBicQKsPd1QwsGgzfu2pcPYbBosZhJknqreRHgsWx32nNEhMjGQX2cgFL8n6wz9xdDYwLcs78N4nsCo32cxEX8RBtwGsEGgybLiQJfk",
+        "eXBVHVRhPYXameQYBiep64CW3Ui6M4wyXQW5u7A4aWgkVMPXC9S49GrzVb5xfQ5nMtLb6gegeLUJZgNs7UybW2r1vMc5oPoBC1b3w1i8E3bdYUPS",
     };
     g_wallet = &fuzzed_wallet;
 }

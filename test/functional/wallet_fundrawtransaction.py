@@ -776,7 +776,7 @@ class RawTransactionsTest(ObscoinTestFramework):
         wwatch = self.nodes[3].get_wallet_rpc('wwatch')
         # Setup change addresses for the watchonly wallet
         desc_import = [{
-            "desc": descsum_create("wpkh(tpubD6NzVbkrYhZ4YNXVQbNhMK1WqguFsUXceaVJKbmno2aZ3B6QfbMeraaYvnBSGpV3vxLyTTK9DYT1yoEck4XUScMzXoQ2U2oSmE2JyMedq3H/1/*)"),
+            "desc": descsum_create("wpkh(eXBVmqrb41mn76qiApykyTDRMWMg688UBh7uzj5x6jy5dui3dWNvBWpzDoUs3Wbbp5YxuMbsWn1wVkS5tzKaHARkou6F5368ii6ohc6xztaFVgAF/1/*)"),
             "timestamp": "now",
             "internal": True,
             "active": True,

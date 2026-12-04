@@ -137,10 +137,10 @@ $ curl localhost:30332/rest/getutxos/checkmempool/b2cdfd7b89def827ff8af7cd9bff76
          "value" : 8.8687,
          "scriptPubKey" : {
             "asm" : "OP_DUP OP_HASH160 1c7cebb529b86a04c683dfa87be49de35bcf589e OP_EQUALVERIFY OP_CHECKSIG",
-            "desc" : "addr(mi7as51dvLJsizWnTMurtRmrP8hG2m1XvD)#gj9tznmy",
+            "desc" : "addr(2Ds5ns8PN54RptAaR3dZaQaTzHvSaCDmQ7A)#5nast8ku",
             "hex" : "76a9141c7cebb529b86a04c683dfa87be49de35bcf589e88ac",
             "type" : "pubkeyhash",
-            "address" : "mi7as51dvLJsizWnTMurtRmrP8hG2m1XvD"
+            "address" : "2Ds5ns8PN54RptAaR3dZaQaTzHvSaCDmQ7A"
          }
       }
    ]

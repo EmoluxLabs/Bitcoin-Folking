@@ -2346,7 +2346,7 @@ static const auto scan_result_status_some = RPCResult{
 
 static RPCMethod scantxoutset()
 {
-    // raw() descriptor corresponding to mainnet address 12cbQLTFMXRnSzktFkuoG3eHoMeFtpTu3S
+    // raw() descriptor corresponding to mainnet address YpKFBv11Sn314EmjBuDyZx9SXCzn2tUnXR
     const std::string EXAMPLE_DESCRIPTOR_RAW = "raw(76a91411b366edfc0a8b66feebae5c2e25a7b6a5d1cf3188ac)#fm24fxxy";
 
     return RPCMethod{

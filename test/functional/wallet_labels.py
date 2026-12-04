@@ -101,7 +101,7 @@ class WalletLabelsTest(ObscoinTestFramework):
             linked_addresses.add(address_group[0][0])
 
         # send 50 from each address to a third address not in this wallet
-        common_address = "msf4WtN1YQKXvNtvdFYt9JBnUD2FB41kjr"
+        common_address = "2E2dGWwjjh8SV5YxZDXCbfSsvNzmZSqH9A5"
         node.sendmany(
             amounts={common_address: 100},
             subtractfeefrom=[common_address],
