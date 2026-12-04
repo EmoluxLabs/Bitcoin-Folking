@@ -1,0 +1,7 @@
+[main]
+host = https://www.transifex.com
+
+[o:obscoin:p:obscoin:r:qt-translation-032x]
+file_filter = src/qt/locale/obscoin_<lang>.ts
+source_file = src/qt/locale/obscoin_en.ts
+source_lang = en

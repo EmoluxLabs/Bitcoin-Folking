@@ -1,0 +1,33 @@
+# /etc/conf.d/obscoind: config file for /etc/init.d/obscoind
+
+# Config file location
+#OBSCOIND_CONFIGFILE="/etc/obscoin/obscoin.conf"
+
+# What directory to write pidfile to?  (created and owned by $OBSCOIND_USER)
+#OBSCOIND_PIDDIR="/var/run/obscoind"
+
+# What filename to give the pidfile
+#OBSCOIND_PIDFILE="${OBSCOIND_PIDDIR}/obscoind.pid"
+
+# Where to write obscoind data (be mindful that the blockchain is large)
+#OBSCOIND_DATADIR="/var/lib/obscoind"
+
+# User and group to own obscoind process
+#OBSCOIND_USER="obscoin"
+#OBSCOIND_GROUP="obscoin"
+
+# Path to obscoind executable
+#OBSCOIND_BIN="/usr/bin/obscoind"
+
+# Nice value to run obscoind under
+#OBSCOIND_NICE=0
+
+# Additional options (avoid -conf and -datadir, use flags above)
+#OBSCOIND_OPTS=""
+
+# The timeout in seconds OpenRC will wait for obscoind to terminate
+# after a SIGTERM has been raised.
+# Note that this will be mapped as argument to start-stop-daemon's
+# '--retry' option, which means you can specify a retry schedule
+# here. For more information see man 8 start-stop-daemon.
+OBSCOIND_SIGTERM_TIMEOUT=600

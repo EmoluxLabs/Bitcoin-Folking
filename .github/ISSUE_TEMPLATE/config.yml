@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Obsidian Seal Coin Security Policy
+    url: https://github.com/obscoin/obscoin/blob/master/SECURITY.md
+    about: View security policy
+  - name: Obsidian Seal Coin Developers
+    url: https://obsidiansealcoin.org
+    about: Obsidian Seal Coin homepage
