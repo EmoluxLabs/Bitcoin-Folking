@@ -23,7 +23,7 @@ class DisableWalletTest (ObscoinTestFramework):
         assert_raises_rpc_error(-32601, 'Method not found', self.nodes[0].getwalletinfo)
         x = self.nodes[0].validateaddress('3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy')
         assert_equal(x['isvalid'], False)
-        x = self.nodes[0].validateaddress('mneYUmWYsuk7kySiURxCi3AGxrAqZxLgPZ')
+        x = self.nodes[0].validateaddress('2DwckUptH2ds4v9WM4hbvEBrQsdv9nGrm7J')
         assert_equal(x['isvalid'], True)
 
 
