@@ -1,25 +1,28 @@
 # Seeds
 
-Utility to generate the seeds.txt list that is compiled into the client
+Utility to generate the seeds list that is compiled into the client
 (see [src/chainparamsseeds.h](/src/chainparamsseeds.h) and other utilities in [contrib/seeds](/contrib/seeds)).
 
-Be sure to update `PATTERN_AGENT` in `makeseeds.py` to include the current version,
-and remove old versions as necessary (at a minimum when SeedsServiceFlags()
-changes its default return value, as those are the services which seeds are added
-to addrman with).
+No fixed seeds are shipped with the Obsidian Seal Coin rebrand: the
+`nodes_*.txt` data files are empty and `src/chainparamsseeds.h`
+contains empty arrays. Bootstrap peers with `-dnsseed`,
+`-seednode=`, or the download assistant instead.
 
-Update `MIN_BLOCKS` in  `makeseeds.py` and the `-m`/`--minblocks` arguments below, as needed.
+To populate the seed lists from your own infrastructure:
 
-The seeds compiled into the release are created from achow101's DNS seed
-and asmap community AS map data. Run the following commands from the
-`/contrib/seeds` directory:
+1. Collect seed node addresses for each network into
+   `seeds_main.txt`, `seeds_signet.txt`, `seeds_test.txt` and
+   `seeds_testnet4.txt` (one `host:port` per line).
+2. Optionally prepare an AS map data file (`asmap-filled.dat`).
+3. Be sure to update `PATTERN_AGENT` in `makeseeds.py` to include the
+   current version, and remove old versions as necessary (at a minimum
+   when `SeedsServiceFlags()` changes its default return value, as
+   those are the services which seeds are added to addrman with).
+4. Update `MIN_BLOCKS` in `makeseeds.py` and the `-m`/`--minblocks`
+   arguments below, as needed.
+5. From the `/contrib/seeds` directory run:
 
 ```
-curl https://mainnet.achownodes.xyz/seeds.txt.gz | gzip -dc >> seeds_main.txt
-curl https://signet.achownodes.xyz/seeds.txt.gz | gzip -dc > seeds_signet.txt
-curl https://testnet.achownodes.xyz/seeds.txt.gz | gzip -dc > seeds_test.txt
-curl https://testnet4.achownodes.xyz/seeds.txt.gz | gzip -dc > seeds_testnet4.txt
-curl https://raw.githubusercontent.com/obscoin-core/asmap-data/main/latest_asmap.dat > asmap-filled.dat
 python3 makeseeds.py -a asmap-filled.dat -s seeds_main.txt > nodes_main.txt
 python3 makeseeds.py -a asmap-filled.dat -s seeds_signet.txt -m 266000 > nodes_signet.txt
 python3 makeseeds.py -a asmap-filled.dat -s seeds_test.txt -m 4650000 > nodes_test.txt
