@@ -21,9 +21,9 @@ def enumerate(args):
     sys.stdout.write(json.dumps([{"fingerprint": "b3c19bfc", "type": "trezor", "model": "trezor_t"}]))
 
 def getdescriptors(args):
-    xpub_pkh = "xpub6CRhJvXV8x2AKWvqi1ZSMFU6cbxzQiYrv3dxSUXCawjMJ1JzpqVsveH4way1yCmJm29KzH1zrVZmVwes4Qo6oXVE1HFn4fdiKrYJngqFFc6"
-    xpub_sh = "xpub6CoNoq3Tg4tGSpom2BSwL42gy864KHo3TXkHxLxBbhvCkgmdVXADQmiHbLZhX3Me1cYhRx7s25Lpm4LnT5zu395ANHsXB2QvT9tqJDAibTN"
-    xpub_wpkh = "xpub6DUcLgY1DfgDy2RV6q4djwwsLitaoZDumbribqrR8mP78fEtgZa1XEsqT5MWQ7gwLwKsTQPT28XLoVE5A97rDNTwMXjmzPaNijoCApCbWvp"
+    xpub_pkh = "HpuQnLdHq6NMUuzqsrdZdrPYQziKx7pBugcZfm57d1ArafhoFJXdwXYQV59j7SZqhsY8PR1QVPNwDm1AmUUQBJ2Y9SnTVsyzZizYKr9ot9kePN3q"
+    xpub_sh = "HpuQnLdfWbGsTT7hyywSZAZRuyWtYULJybBorJZDxX3HZgTz6mD6aCE4pZHAL6KSPRNiifborq435vawpjb66ghjwgQ3SEzcJqMKXyTAQfHxRFrH"
+    xpub_wpkh = "HpuQnLeLk88MzziVwW94HFD3cPQoiqw7W5TEicdLPAYBoDXT19BZqPGUcfkKsx4ECJT41zvb2rWJfve8Ln1yPPkrtrdSDEEUZeiUzF34mXvD3fZA"
 
     sys.stdout.write(json.dumps({
         "receive": [

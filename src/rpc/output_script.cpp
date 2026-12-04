@@ -266,7 +266,7 @@ static UniValue DeriveAddresses(const Descriptor* desc, int64_t range_begin, int
 
 static RPCMethod deriveaddresses()
 {
-    const std::string EXAMPLE_DESCRIPTOR = "wpkh([d34db33f/84h/0h/0h]xpub6DJ2dNUysrn5Vt36jH2KLBT2i1auw1tTSSomg8PhqNiUtx8QX2SvC9nrHu81fT41fvDUnhMjEzQgXnQjKEu3oaqMSzhSrHMxyyoEAmUHQbY/0/*)#cjjspncu";
+    const std::string EXAMPLE_DESCRIPTOR = "wpkh([d34db33f/84h/0h/0h]HpuQnLeAAQpJyeubo2zftsf1HyeJtDDoqCuuGHUHSEpj5v8nNuUTMDjMXLfEtnszhZnR6KuUeBoGx9W1gWKA3Yre6SqodKhSEWcGaWH4oXpas6L9/0/*)#janw4u9l";
 
     return RPCMethod{
         "deriveaddresses",

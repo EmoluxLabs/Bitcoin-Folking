@@ -25,12 +25,12 @@ BIP32_HARDENED = 0x80000000
 def get_version(private=False, mainnet=False):
     if mainnet:
         if private:
-            return bytes.fromhex("0488ADE4")
-        return bytes.fromhex("0488B21E")
+            return bytes.fromhex("4F4253E4")
+        return bytes.fromhex("4F42531E")
 
     if private:
-        return bytes.fromhex("04358394")
-    return bytes.fromhex("043587CF")
+        return bytes.fromhex("B0BDAC1B")
+    return bytes.fromhex("B0BDACE1")
 
 def hardened(index):
     assert 0 <= index < BIP32_HARDENED
@@ -164,23 +164,23 @@ class TestFrameworkExtendedKey(unittest.TestCase):
             [
                 "000102030405060708090a0b0c0d0e0f",
                 [
-                    ["m", "xprv9s21ZrQH143K3QTDL4LXw2F7HEK3wJUD2nW2nRk4stbPy6cq3jPPqjiChkVvvNKmPGJxWUtg6LnF5kejMRNNU3TGtRBeJgk33yuGBxrMPHi", "xpub661MyMwAqRbcFtXgS5sYJABqqG9YLmC4Q1Rdap9gSE8NqtwybGhePY2gZ29ESFjqJoCu1Rupje8YtGqsefD265TMg7usUDFdp6W1EGMcet8"],
-                    ["m/0h", "xprv9uHRZZhk6KAJC1avXpDAp4MDc3sQKNxDiPvvkX8Br5ngLNv1TxvUxt4cV1rGL5hj6KCesnDYUhd7oWgT11eZG7XnxHrnYeSvkzY7d2bhkJ7", "xpub68Gmy5EdvgibQVfPdqkBBCHxA5htiqg55crXYuXoQRKfDBFA1WEjWgP6LHhwBZeNK1VTsfTFUHCdrfp1bgwQ9xv5ski8PX9rL2dZXvgGDnw"],
-                    ["m/0h/1", "xprv9wTYmMFdV23N2TdNG573QoEsfRrWKQgWeibmLntzniatZvR9BmLnvSxqu53Kw1UmYPxLgboyZQaXwTCg8MSY3H2EU4pWcQDnRnrVA1xe8fs", "xpub6ASuArnXKPbfEwhqN6e3mwBcDTgzisQN1wXN9BJcM47sSikHjJf3UFHKkNAWbWMiGj7Wf5uMash7SyYq527Hqck2AxYysAA7xmALppuCkwQ"],
-                    ["m/0h/1/2h", "xprv9z4pot5VBttmtdRTWfWQmoH1taj2axGVzFqSb8C9xaxKymcFzXBDptWmT7FwuEzG3ryjH4ktypQSAewRiNMjANTtpgP4mLTj34bhnZX7UiM", "xpub6D4BDPcP2GT577Vvch3R8wDkScZWzQzMMUm3PWbmWvVJrZwQY4VUNgqFJPMM3No2dFDFGTsxxpG5uJh7n7epu4trkrX7x7DogT5Uv6fcLW5"],
-                    ["m/0h/1/2h/2", "xprvA2JDeKCSNNZky6uBCviVfJSKyQ1mDYahRjijr5idH2WwLsEd4Hsb2Tyh8RfQMuPh7f7RtyzTtdrbdqqsunu5Mm3wDvUAKRHSC34sJ7in334", "xpub6FHa3pjLCk84BayeJxFW2SP4XRrFd1JYnxeLeU8EqN3vDfZmbqBqaGJAyiLjTAwm6ZLRQUMv1ZACTj37sR62cfN7fe5JnJ7dh8zL4fiyLHV"],
-                    ["m/0h/1/2h/2/1000000000", "xprvA41z7zogVVwxVSgdKUHDy1SKmdb533PjDz7J6N6mV6uS3ze1ai8FHa8kmHScGpWmj4WggLyQjgPie1rFSruoUihUZREPSL39UNdE3BBDu76", "xpub6H1LXWLaKsWFhvm6RVpEL9P4KfRZSW7abD2ttkWP3SSQvnyA8FSVqNTEcYFgJS2UaFcxupHiYkro49S8yGasTvXEYBVPamhGW6cFJodrTHy"],
+                    ["m", "HpuRGgwmAE3xW4ubJtNZDC9yRaXPVXAzqVF74r87UbbLAvrRErQJWZogdixnVvgzBmyZznCnoyJdCxWCTYuQGYNnYM1GX6qNruEXMHFTH3Ki9cRe", "HpuQnLWsVkomAcURKowh5Sp5Dpt8L8GLuixk7cAMgZY66TboSk7FKzoXcTPSHYNemg2ipL97A9fpfketWdhXgphypLFEPZEP2DFisDVP2NijBn3j"],
+                    ["m/0h", "HpuRGgzoKZhus2ia7eamntqedkdwb43UzQs37FWou4My9UkeJjzvbjh623nUM3Tyjg9ddJSm4VmpMMGxpBUr4EVLdRVv8yFzspGETkh5cAA6j9nD", "HpuQnLZuf6TiXaHQ8a9uf9VkRzzgRf8q4eagA1Z472Jj51W2WdhsRAgvznD88fAufvGhDw1kECF5tn6johzWdGD8yyYQqyLa6abdhzzGH6GX9PvT"],
+                    ["m/0h/1", "HpuRGh3CSQ3LDz1m5oRQqjZt7SyocSGvQ86UJp9cxWUBaKnfL3Sp2PW2LSm4hixZ6Wnyi4KnToH6wxiJ9ydpVzsinFkS3gUgHgC7XRBQni28xCH5", "HpuQnLcJmvo8tXab6izYhzDyuhLYT3NGUMp7MaBsAUQwVrY3Xw9kqpVsKBBiVLdvnxHZXZBL8UKeyemo57MztnPgX6wKg1pUvDEtDVrprpfr74w8"],
+                    ["m/0h/1/2h", "HpuRGh4U672vwEAQMR4wEghfr8YXgobp1dQtKTwtVmsJ7VQwusM7p2QAYVsba1nFizuSmNCErfUuJz51JnfK1eNGBdkA1grjiFThy28kvcDzDNuv", "HpuQnLdaRdnjbmjENLe56wMmeNuGXQhA5s8XNDz8hjp432AL7m44dTQ1XEJFMdS9ef6hQLy1KmL8SPgBFYr8Spqj43QD7P8Rka4T5FFWPqP8fYL8"],
+                    ["m/0h/1/2h/2", "HpuRGh5iKpm7SJMpXVWu2tfSLxA3XgG1G4DAkrcRkG3x87sxSeREmaPwKiK9F1FzXp9CRYrfUa5A2wdF73pTBPLPFMdhzXxZcEoMPKhhKmfNymf3", "HpuQnLepfMWv6qveYR62u9KY9CWnNHMMLHvoocefxDzi3edLeY8Bb1PnJSjo2cuiqSb6TUrHRJGxiRBN8BHeU1deMEzbF9BVKJWQb9znnhQzPyve"],
+                    ["m/0h/1/2h/2/1000000000", "HpuRGh8GUAJEafbQGmdAC7qNCyY4iaY8bkD4E25WJD1CNt7GYLDncBH4tL93xhXABe48hcApjaytFTsxtAAU9cus7qgrMQ5Um9dyNvG6n8EvEfrC", "HpuQnLhNoh43FDAEHhCJ4NVU1DtoZBdUfyvhGn7kWAwxJQrekDvjRcGus4ZhkKDx9mmQEvXNXhVP7Eq24CPajEEXx6CSpGYDhzNGGpWKZS17RvNT"],
                 ]
             ],
             [
                 "fffcf9f6f3f0edeae7e4e1dedbd8d5d2cfccc9c6c3c0bdbab7b4b1aeaba8a5a29f9c999693908d8a8784817e7b7875726f6c696663605d5a5754514e4b484542",
                 [
-                    ["m", "xprv9s21ZrQH143K31xYSDQpPDxsXRTUcvj2iNHm5NUtrGiGG5e2DtALGdso3pGz6ssrdK4PFmM8NSpSBHNqPqm55Qn3LqFtT2emdEXVYsCzC2U", "xpub661MyMwAqRbcFW31YEwpkMuc5THy2PSt5bDMsktWQcFF8syAmRUapSCGu8ED9W6oDMSgv6Zz8idoc4a6mr8BDzTJY47LJhkJ8UB7WEGuduB"],
-                    ["m/0", "xprv9vHkqa6EV4sPZHYqZznhT2NPtPCjKuDKGY38FBWLvgaDx45zo9WQRUT3dKYnjwih2yJD9mkrocEZXo1ex8G81dwSM1fwqWpWkeS3v86pgKt", "xpub69H7F5d8KSRgmmdJg2KhpAK8SR3DjMwAdkxj3ZuxV27CprR9LgpeyGmXUbC6wb7ERfvrnKZjXoUmmDznezpbZb7ap6r1D3tgFxHmwMkQTPH"],
-                    ["m/0/2147483647h", "xprv9wSp6B7kry3Vj9m1zSnLvN3xH8RdsPP1Mh7fAaR7aRLcQMKTR2vidYEeEg2mUCTAwCd6vnxVrcjfy2kRgVsFawNzmjuHc2YmYRmagcEPdU9", "xpub6ASAVgeehLbnwdqV6UKMHVzgqAG8Gr6riv3Fxxpj8ksbH9ebxaEyBLZ85ySDhKiLDBrQSARLq1uNRts8RuJiHjaDMBU4Zn9h8LZNnBC5y4a"],
-                    ["m/0/2147483647h/1", "xprv9zFnWC6h2cLgpmSA46vutJzBcfJ8yaJGg8cX1e5StJh45BBciYTRXSd25UEPVuesF9yog62tGAQtHjXajPPdbRCHuWS6T8XA2ECKADdw4Ef", "xpub6DF8uhdarytz3FWdA8TvFSvvAh8dP3283MY7p2V4SeE2wyWmG5mg5EwVvmdMVCQcoNJxGoWaU9DCWh89LojfZ537wTfunKau47EL2dhHKon"],
-                    ["m/0/2147483647h/1/2147483646h", "xprvA1RpRA33e1JQ7ifknakTFpgNXPmW2YvmhqLQYMmrj4xJXXWYpDPS3xz7iAxn8L39njGVyuoseXzU6rcxFLJ8HFsTjSyQbLYnMpCqE2VbFWc", "xpub6ERApfZwUNrhLCkDtcHTcxd75RbzS1ed54G1LkBUHQVHQKqhMkhgbmJbZRkrgZw4koxb5JaHWkY4ALHY2grBGRjaDMzQLcgJvLJuZZvRcEL"],
-                    ["m/0/2147483647h/1/2147483646h/2", "xprvA2nrNbFZABcdryreWet9Ea4LvTJcGsqrMzxHx98MMrotbir7yrKCEXw7nadnHM8Dq38EGfSh6dqA9QWTyefMLEcBYJUuekgW4BYPJcr9E7j", "xpub6FnCn6nSzZAw5Tw7cgR9bi15UV96gLZhjDstkXXxvCLsUXBGXPdSnLFbdpq8p9HmGsApME5hQTZ3emM2rnY5agb9rXpVGyy3bdW6EEgAtqt"]
+                    ["m", "HpuRGgwmAE3xW4ubJskKTXBbUDViutRtAUXDFqTbyaaFigEuPfgoN13rQkRZWSESXiM3v8F3C9NTTMJuTBqkUDBTDXXuhFnZzenjA5obErAy3UP5", "HpuQnLWsVkomAcURKoKTKmqhGTrTkVXEEiErJbVrBYX1eCzHbZPkBS3hPUrDJ3trWs38Xid2zf4JhWYUo6L1RHy3umfvtLSuV8GMbKVJNx4c4r7g"],
+                    ["m/0", "HpuRGgz9GNmv8tE6RSpe5DoDH7xcY539DqUW7HDTdfKJ6vDJHAzeQyRM4cSPsZUcQEs93NWFzPwAbqcb4pVvqC1cUAP1mcEhcqPFNCLR21dwsNu5", "HpuQnLZFbuXioRnvSNPmwUTK5NKMNg8VJ5C9A3FhqdG42SxgV4hbEQRC3Ls3fBB6dcdVQSXka5fZwtDvZU8KtphNG7BgDSyS3LcBEBKgekBB49AD"],
+                    ["m/0/2147483647h", "HpuRGh2PHt5ZUDyxXeUuemEdnkXbSqiXB7UtmSs26K9YCfYdhTY1VYv192GKucGSWcn2XpYBYkM2Gi6xffpHXQYMCdJJK5dERjnVVsehhgWuhcUu", "HpuQnLbVdQqN8mYnYa43X1tjaztLHSosFMCXpCuGJH6J8CJ1uMExJyur7kgyhDv3uzhxCUe4tkjipphEKG49kat8pvqGabeBGWBduenpM5JyVXyW"],
+                    ["m/0/2147483647h/1", "HpuRGh4EQA2kUSBvJrvAhT7vk5X2NZTsgMnSXBUVnNWcEVFeJmvWHUxsdQTovZb5H9fkvv2S1ywFVFNgqe7ET5w4QbeDbxWLJygLUfWSBRh4xWyU", "HpuQnLdLjgnZ8ykkKnVJZhn2YKsmDAZDkbW5ZwWjzLTNA212WfdT6uxic8tTiBGuhVZPwmSogDxJXiG4VZwYshi9mB2HUKaH427hcVp18CJqVF3q"],
+                    ["m/0/2147483647h/1/2147483646h", "HpuRGh6PRfFPPMyE1V13ma3c3NMTAWcGYcF1k4gxh4jwAwEhL7UkBYX6RkqzHEwrzfQeLNLn3enkD6iqtn3x55QSgF2K7BYydPapsQugLVXDpAyX", "HpuQnLfVmC1C3uY42QaBdphhqciC17hccqxenpjCu2gh6Tz5Y1BgzyWwQVGe4rcXb41AjysxecvKziDGbb8ddwiphpCtaE4mcAoiyY6KfqQ2uYDe"],
+                    ["m/0/2147483647h/1/2147483646h/2", "HpuRGh7xjrpfQrzN1PBsySuahYMLArL3uhUMwPqmkYyprGfKbgeK2n74MchceMVEdVD217Aim5JApw36TwSyrLx6qxTznDY4mB7ZechJdAoPbh8S", "HpuQnLh55PaU5QZC2Jm1qhZgVni51TRPywBzz9t1xWvamoQhoaMFrD6uLM8GRyC7m2TAU6Fbx6W5Ars2ezqvQrj2uSy28jg9GLJBMrtezEks86Cp"]
                 ]
             ]
         ]
